@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT PROJECT 2Q</title>
+
+    <!--design tag-->
+    <style>
+        body {
+            background-image: url('https://img.freepik.com/free-vector/gray-3d-geometric-modern-background_53876-89239.jpg?semt=ais_hybrid&w=740&q=80');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        #textofnav{
+        font-family: monospace, Lucida Console;
+        font-weight: bold;
+        font-size: 20px;
+        position: relative;
+        color: rgb(192, 158, 84) ;
+   
+    }
+
+    .custom-navbar {
+  background-color: rgb(29, 41, 99);
+  padding: 15px 20px;
+  box-shadow: 0 4px 12px rgba(192, 158, 84);
+  border-radius: 0 0 15px 15px;
+   }
+
+    </style>
+</head>
+<br>
+          <!-- to switch tabs -->
+  <nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container">
+        <a class="navbar-brand" href="index.html" id="textofnav">O.B Montessori High School</a>
+        <div class="navbar-nav">
+        <a class="nav-link active" href="index.html" id="textofnav">Home</a>
+        <a class="nav-link" href="seatwork.html" id="textofnav">GWA Calculator</a>
+        <a class="nav-link" href="skillstest.html" id="textofnav">Choose Club</a>
+  </div>
+  </div>
+  </nav>
+
+<br><br>
+
+<!--start body tag-->
+<body class="container mt-4">
+
+  <div class="row align-items-center bg-light p-4 rounded">
+
+    <!-- LEFT: TEXT -->
+    <div class="col-md-6">
+        <p>
+            Welcome to O.B Montessori Fairview Campus
+        </p>
+      <p>
+        We are a forward-thinking coeducational school for grades K12 that provides a good substitute for foreign schools.
+      </p>
+      <p>
+        To prepare a child for life, we at OBMC combine innovation and tradition.
+      </p>
+      <p>
+        Our goal is to grow our students into productive, self-improving people who can lead, prosper, and have an impact on the future of a world that is constantly changing.
+      </p>
+      <p>
+        Discover the lively community that makes OBMC a special place for a child to grow and develop by exploring our programs.
+      </p>
+      <br>
+       <button class="btn btn-primary"style="width: 110px;" py-click="read_more" type="submit">Read More</button>
+       <div id="readmore"></div>
+
+      <br>
+       <a href="https://docs.google.com/document/d/1DWw8todRUfFxFpyW5wQm0SKh21KEWR83Vlat8ejXo6g/edit?usp=sharing">Reference/s</a>
+    </div>
+
+    <!-- RIGHT: IMAGE -->
+    <div class="col-md-6 text-end">
+      <img
+        src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/ee62633f-ffa1-4db9-b3fd-96f21033d690/DSC06610.jpg"
+        class="img-fluid rounded"
+        style="max-width: 550px; height: 470px;"
+        alt="OBMC School"
+      >
+    </div>
+
+  </div>
+
+          <!-- Connect -->
+        <py-script src="main.py"></py-script>  <!--pyscript-->
+    </div>
+
+</body>
+</html>

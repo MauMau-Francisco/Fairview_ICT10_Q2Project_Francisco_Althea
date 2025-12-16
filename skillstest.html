@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT PROJECT 2Q club page</title>
+
+    <!--design tag-->
+    <style>
+        body {
+            background-image: url('https://img.freepik.com/free-vector/gray-3d-geometric-modern-background_53876-89239.jpg?semt=ais_hybrid&w=740&q=80');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        #textofnav{
+        font-family: monospace, Lucida Console;
+        font-weight: bold;
+        font-size: 20px;
+        position: relative;
+        color: rgb(192, 158, 84) ;
+   
+    }
+
+    .custom-navbar {
+  background-color: rgb(29, 41, 99);
+  padding: 15px 20px;
+  box-shadow: 0 4px 12px rgba(192, 158, 84);
+  border-radius: 0 0 15px 15px;
+   }
+
+   #result {
+    color: darkblue;     
+    font-family: 'Courier New', Courier, monospace; 
+    font-size: 18px;       
+    margin-top: 10px;      
+   }
+
+     h2 {
+     color: navy;
+     font-family: cursive;
+    }
+    
+     h3 {
+     color: navy;
+     font-family: 'Courier New', Courier, monospace;
+    }
+    
+     h4 {
+     color: navy;
+     font-family: 'Courier New', Courier, monospace;
+    }
+
+    </style>
+</head>
+<br>
+          <!-- to switch tabs -->
+  <nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container">
+        <a class="navbar-brand" href="index.html" id="textofnav">O.B Montessori High School</a>
+        <div class="navbar-nav">
+        <a class="nav-link active" href="index.html" id="textofnav">Home</a>
+        <a class="nav-link" href="seatwork.html" id="textofnav">GWA Calculator</a>
+        <a class="nav-link" href="skillstest.html" id="textofnav">Choose Club</a>
+  </div>
+  </div>
+  </nav>
+
+  <br><br>
+
+<!--start body tag-->
+<body class="container mt-4">
+
+  <div class="text-center bg-light text-white p-3 rounded">
+
+<br>
+        <h2>School Club Information ☀</h2><!--Title-->
+
+<br>
+        <h3>Choose a club that suits your interests and hobbies!</h3> <!--Co-title-->
+<br>
+        <h4>Select a Club:</h4>  <!--Co-title-->
+<br>
+   
+    <select class="form-select" id="clubs">   <!--Options for your chosen Club -->
+     <option selected>Choose</option>
+       <option id="marching">Marching Band</option>   <!--we use option tag to get multiple options-->
+       <option id="glee">Glee Club</option>
+       <option id="dance">Dance Club</option>
+       <option id="math">Math Club</option>
+       <option id="science">Science Club</option>
+       <option id="arts">Communications Arts Club</option>
+       <option id="cocc">COCC</option>
+       <option id="ss">Social Science Club</option>
+       <option id="vball">Volleyball Varsity</option>
+       <option id="bball">Basketball Varsity</option>
+
+</select>
+
+<br>
+
+   <div class="text-center">  <!-- center align the button-->
+       <button class="btn btn-primary"style="width: 110px;" py-click="submit_club" type="submit">Club Info</button>
+       <div id="result"></div> <!-- see the results of our selected club when we press the button from main2.py-->
+
+
+
+  </div></div></div>
+
+          <!-- Connect -->
+        <py-script src="main2.py"></py-script>  <!--pyscript-->
+    </div>
+
+</body>
+</html>
